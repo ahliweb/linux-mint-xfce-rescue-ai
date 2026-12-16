@@ -8,6 +8,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Documentation
 
+- Adopted the internal cross-portfolio input validation and sanitization standard (DL-190) as `docs/input-validation-and-sanitization.md` with a pointer in `AGENTS.md` (Safety invariants); a read-only gap audit is tracked in ahliweb/linux-mint-xfce-rescue-ai#102. Documentation only: no code, schema, catalog, skill, or test changes.
 - Design and threat model for a planned Android user-file backup action (ahliweb/linux-mint-xfce-rescue-ai#98, part 1 of #97), documentation only and marked **Planned**: `docs/android.md` (new section with owner decisions D1-D5 of 2026-11-26, location `<state-dir>/android-backups/<backup-id>/` inside the persistence image, fixed source allowlist, integer-only device queries, staging pull with a local symlink-safe walk, closed refusal codes, typed consent, manifest `rescue-android-backup/1`, `--backup-ref`, retention text, flow diagram, and pointers in Privasi, validator limits, and Backup dan rollback), `docs/security-model.md` (new threat table), and `docs/repair-framework.md` (planned risk class `privacy`). No code, schema, catalog, skill, or test changes: nothing reads user data from a phone until part 2 (#99), which waits for the security review of this design. This documents a planned reversal of the `adb pull` prohibition, so review before release follows `docs/ownership-and-governance.md`.
 
 ### Added
